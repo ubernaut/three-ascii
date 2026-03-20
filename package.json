@@ -1,0 +1,11 @@
+{
+  "name": "three-ascii",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.1"
+  }
+}
